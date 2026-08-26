@@ -1,0 +1,6 @@
+{
+  "name": "ScriptVoice AI",
+  "description": "AI Script-to-Voice YouTube Creator App with natural voiceover synthesis, video synchronization, subtitles, and metadata assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
